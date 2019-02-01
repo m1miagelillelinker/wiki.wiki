@@ -1,2 +1,2 @@
 01/02/2019 - Version 1
-[Cliquez ici](https://drive.google.com/file/d/1ZqSQDSG52B6CfcKmwyR0KomJ2dI6sKlu/view?usp=sharing) pour consulter le document.
+[Cliquez ici](https://docs.google.com/document/d/1DBs0Drbyk7ELfAWnszl9VDDb15JraUGAVpGVP1xfQyk/edit?usp=sharing) pour consulter le document.
