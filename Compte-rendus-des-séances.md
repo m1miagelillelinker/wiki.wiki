@@ -13,3 +13,12 @@ Personna et story simplifiée associée
 Benchmarking 
 
 ***
+
+Séance du 1er Février
+Organisation de la rédaction de l'analyse fonctionelle
+
+***
+
+Séance du 8 Février 
+Point sur l'évolution du cahier des charges
+
