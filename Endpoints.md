@@ -4,7 +4,7 @@ get /product/{source}/{id}
 
 ## /user
 
-get /user/id
+get /user/{id}
 
 put /user/ + user (create or update)
 
@@ -29,3 +29,10 @@ put /vote/comment/ + vote {id_user, idComment, valeur du vote}
 ## /tag
 
 post /tag/{idProduit}/ + tag
+
+## /sub
+put /sub/{idUserA}/{idUserB}
+
+delete /sub/{idUserA}/{idUserB}
+
+
