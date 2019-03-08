@@ -1,6 +1,10 @@
 ## /product
 
-get /product/{source}/{id}
+get /product/{id}
+
+get /product/asso/{id}
+
+get /product/tags/{id}
 
 ## /user
 
