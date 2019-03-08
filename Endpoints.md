@@ -1,21 +1,27 @@
-/product
+## /product
+
 get /product/{source}/{id}
 
-/user
+## /user
+
 get /user/id
 put /user/ + user (create or update)
 
-/association
+## /association
+
 get /association/{id}
 post /association/ + association
 delete /association/{id}
 
-/comment
+## /comment
+
 put /comment/{idAsso}/ + comment (create or update)
 
-/vote
+## /vote
+
 put /vote/asso/ + vote {id_user, idAsso, valeur du vote}
 put /vote/comment/ + vote {id_user, idComment, valeur du vote}
 
-/tag
+## /tag
+
 post /tag/{idProduit}/ + tag
