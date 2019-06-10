@@ -20,9 +20,24 @@ post /association/ + association
 
 delete /association/{id}
 
-## /comment
+## commentaire
 
-put /comment/{idAsso}/ + comment (create or update)
+By User ID
+https://hicjv4.azurewebsites.net/commentaire/ByUserId/?userId=1
+
+By Asso Pair Id
+https://hicjv4.azurewebsites.net/ByAssoPairId/?pairId=3
+
+new
+https://hicjv4.azurewebsites.net/commentaire/new Body type { "commentaire":"blablabla", "idUser":1, "idPair":12 } retourne le commentaire persisté
+
+les deux methodes
+
+https://hicjv4.azurewebsites.net/commentaire/hide
+https://hicjv4.azurewebsites.net/commentaire/update
+peuvent être appelées avec un POST comme celui ci: { "id": 14, "commentaire": "texte", "note": 3, "idUser": 2, "idPair": 23, "status": 1, "createdat": "2019-06-06T15:43:56.880+0000", "updatedAt": "2019-06-06T15:43:56.880+0000" }
+
+hide result:(status updated) { "id": 14, "commentaire": "blablablaUPDATED6", "note": 3, "idUser": 2, "idPair": 23, "status": 4, "createdat": "2019-06-06T15:43:56.880+0000", "updatedAt": "2019-06-06T15:47:33.263+0000" }
 
 ## /vote
 
