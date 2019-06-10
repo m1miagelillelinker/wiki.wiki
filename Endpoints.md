@@ -1,38 +1,39 @@
-## /product
+# /product
 
-get /product/{id}
+## get /product/{id}
 
-get /product/asso/{id}
+## get /product/asso/{id}
 
-get /product/tags/{id}
+## get /product/tags/{id}
 
-## /user
+# /user
 
-get /user/{id}
+# get /user/{id}
 
-put /user/ + user (create or update)
+# put /user/ + user (create or update)
 
 ## /association
 
-get /association/{id}
+# get /association/{id}
 
-post /association/ + association
+# post /association/ + association
 
-delete /association/{id}
+# delete /association/{id}
 
+# get /association/last
 TOP 5 des associations: https://hicjv4.azurewebsites.net/association/last
 Attention les associations remontent par paires seules les association impaires sont a considerer, les autres ont les asso symetriques
 
 
 ## commentaire
 
-By User ID
+# By User ID: GET /commentaire/ByUserId/?userId=1
 https://hicjv4.azurewebsites.net/commentaire/ByUserId/?userId=1
 
-By Asso Pair Id
+By Asso Pair Id: **GET** /ByAssoPairId/?pairId=3
 https://hicjv4.azurewebsites.net/ByAssoPairId/?pairId=3
 
-new
+new: **POST**
 https://hicjv4.azurewebsites.net/commentaire/new Body type { "commentaire":"blablabla", "idUser":1, "idPair":12 } retourne le commentaire persisté
 
 les deux methodes
