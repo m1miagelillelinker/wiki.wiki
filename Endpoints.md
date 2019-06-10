@@ -20,6 +20,10 @@ post /association/ + association
 
 delete /association/{id}
 
+TOP 5 des associations: https://hicjv4.azurewebsites.net/association/last
+Attention les associations remontent par paires seules les association impaires sont a considerer, les autres ont les asso symetriques
+
+
 ## commentaire
 
 By User ID
