@@ -8,55 +8,58 @@
 
 # /user
 
-# get /user/{id}
+## get /user/{id}
 
-# put /user/ + user (create or update)
+## put /user/ + user (create or update)
 
-## /association
+# /association
 
-# get /association/{id}
+## PUT create /association/create
+https://hicjv4.azurewebsites.net/association/create?idProductA=tt0448115&idfournA=film&idProductB=tt3498820&idfournB=film
 
-# post /association/ + association
+## get /association/{id}
 
-# delete /association/{id}
+## post /association/ + association
 
-# get /association/last
+## delete /association/{id}
+
+## get /association/last
 TOP 5 des associations: https://hicjv4.azurewebsites.net/association/last
 Attention les associations remontent par paires seules les association impaires sont a considerer, les autres ont les asso symetriques
 
 
-## commentaire
+# commentaire
 
-# By User ID: GET /commentaire/ByUserId/?userId=1
+## By User ID: GET /commentaire/ByUserId/?userId=1
 https://hicjv4.azurewebsites.net/commentaire/ByUserId/?userId=1
 
-By Asso Pair Id: **GET** /ByAssoPairId/?pairId=3
+## By Asso Pair Id: **GET** /ByAssoPairId/?pairId=3
 https://hicjv4.azurewebsites.net/ByAssoPairId/?pairId=3
 
-new: **POST**
+## new: **POST**
 https://hicjv4.azurewebsites.net/commentaire/new Body type { "commentaire":"blablabla", "idUser":1, "idPair":12 } retourne le commentaire persisté
 
-les deux methodes
 
+## hide et update
 https://hicjv4.azurewebsites.net/commentaire/hide
 https://hicjv4.azurewebsites.net/commentaire/update
 peuvent être appelées avec un POST comme celui ci: { "id": 14, "commentaire": "texte", "note": 3, "idUser": 2, "idPair": 23, "status": 1, "createdat": "2019-06-06T15:43:56.880+0000", "updatedAt": "2019-06-06T15:43:56.880+0000" }
 
 hide result:(status updated) { "id": 14, "commentaire": "blablablaUPDATED6", "note": 3, "idUser": 2, "idPair": 23, "status": 4, "createdat": "2019-06-06T15:43:56.880+0000", "updatedAt": "2019-06-06T15:47:33.263+0000" }
 
-## /vote
+# /vote
 
-put /vote/asso/ + vote {id_user, idAsso, valeur du vote}
+## put /vote/asso/ + vote {id_user, idAsso, valeur du vote}
 
-put /vote/comment/ + vote {id_user, idComment, valeur du vote}
+## put /vote/comment/ + vote {id_user, idComment, valeur du vote}
 
-## /tag
+# /tag
 
-post /tag/{idProduit}/ + tag
+## post /tag/{idProduit}/ + tag
 
-## /sub
-put /sub/{idUserA}/{idUserB}
+# /sub
+## put /sub/{idUserA}/{idUserB}
 
-delete /sub/{idUserA}/{idUserB}
+## delete /sub/{idUserA}/{idUserB}
 
 
